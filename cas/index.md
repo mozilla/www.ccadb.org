@@ -10,6 +10,7 @@
 ## Types of Cases
 * [Managing CA Owner and Root Certificate Records (Add/Update Root Request)](updates)
 * [Submitting a Root Inclusion Request](inclusion)
+* [Submitting a Root or Trust Bit Removal Request](removal)
 * [Managing Points of Contact (Add/Update Contacts)](contacts)
 
 ## Certificate Records, Fields, and Validation
