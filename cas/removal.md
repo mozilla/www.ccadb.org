@@ -1,6 +1,6 @@
 # Submitting a Root or Trust Bit Removal Request
 
-CA Owners use a **Root or Trust Bit Removal** case in the CCADB to ask a participating Root Store Operator (**Apple**, **Google Chrome**, or **Mozilla**) to remove one or more Root CA Certificates, turn off specific trust bits, apply a distrust-after constraint, or end Extended Validation (EV) treatment.
+CA Owners use a **Root or Trust Bit Removal** case in the CCADB to ask a participating Root Store Operator (**Apple**, **Google Chrome**, **Microsoft**, or **Mozilla**) to remove one or more Root CA Certificates, turn off specific trust bits, apply a distrust-after constraint, or end Extended Validation (EV) treatment.
 
 Each **Root or Trust Bit Removal** case targets **one** Root Store Program. You can include multiple Root CA Certificates in the same case (requested actions and outcomes are tracked per certificate), and use **Clone Request** to copy the request into a separate case for another Root Store Program.
 
