@@ -68,11 +68,11 @@ All URL fields must contain a full web address starting with `https://` or `http
 
 ### Adding Constraint Entries
 
-The **CONSTRAINTS** card appears for `Constraint` requests on **Apple**, and for both `Constraint` and `Full removal` requests on **Google Chrome** and **Microsoft**. (**Mozilla** uses dedicated `Distrust After` actions with a proposed date field instead of constraint entries.)
+The **CONSTRAINTS** card appears for `Constraint` requests on **Apple**, and for both `Constraint` and `Full removal` requests on **Google Chrome**. (**Mozilla** uses dedicated `Distrust After` actions with a proposed date field instead of constraint entries.)
 
 1. Click **`+`** on the **CONSTRAINTS** card.
-2. On **Google Chrome** and **Microsoft** cases, select the trust bits (EKUs) affected by the constraint. On **Apple** cases, no trust bits are selected because the constraint applies to all purposes.
-3. Enter the constraint date (`Effective Date (from 00:00 UTC)` for Apple, `SCTNotAfter Date` for Google Chrome, or `Not Before Date` for Microsoft) and optional notes, then click **Save**.
+2. On **Google Chrome** cases, select the trust bits affected by the constraint. On **Apple** cases, no trust bits are selected because the constraint applies to all purposes.
+3. Enter the constraint date (`Effective Date (from 00:00 UTC)` for Apple or `SCTNotAfter Date` for Google Chrome) and optional notes, then click **Save**.
 
 A certificate may hold multiple constraint entries. At least one constraint entry is required to submit a `Constraint` request. Once the Root Store Operator records a `Date Applied` on an entry, that entry displays as `Applied` and is locked for the CA Owner.
 
